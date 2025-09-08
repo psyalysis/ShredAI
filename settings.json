@@ -1,0 +1,165 @@
+{
+  "skeleton_visualizer": {
+    "frame_dimensions": {
+      "width": 1600,
+      "height": 1200
+    },
+    "dynamic_zoom": {
+      "enabled": false,
+      "padding": 0.25,
+      "smoothing_alpha": 0.3,
+      "visibility_threshold": 0.5,
+      "warmup_frames": 10,
+        "min_scale": 0.3,
+        "max_scale": 0.5,
+      "max_scale_change": 0.05
+    },
+    "animation": {
+      "delay_ms": 100,
+      "replay_speed_multiplier": 0.5
+    }
+  },
+  "label_tricks": {
+    "ui": {
+      "window": {
+        "width": 1200,
+        "height": 600,
+        "resizable": true,
+        "open_size": {
+          "width": 1200,
+          "height": 600
+        }
+      },
+      "sidebar": {
+        "width": 600
+      },
+      "hotbar": {
+        "height": 60,
+        "enabled": false
+      }
+    },
+    "video": {
+      "playback": {
+        "frame_delay_ms": 30,
+        "playback_speed": 0.5
+      },
+      "navigation": {
+        "jump_back_seconds": 5,
+        "jump_forward_seconds": 5,
+        "step_back_frames": 2,
+        "step_forward_frames": 2
+      }
+    },
+    "skeleton": {
+      "tracking": {
+        "max_history": 5,
+        "key_reset_delay": 2
+      },
+      "display": {
+        "aspect_ratio": "16:9"
+      }
+    },
+    "clips": {
+      "export": {
+        "quality": "high",
+        "codec": "mp4v"
+      }
+    }
+  },
+  "file_paths": {
+    "clips_directory": "clips",
+    "rigged_directory": "rigged",
+    "metadata_file": "metadata.json"
+  },
+  "colors": {
+    "skeleton": {
+      "face": [
+        255,
+        255,
+        255
+      ],
+      "torso": [
+        0,
+        255,
+        255
+      ],
+      "left_arm": [
+        0,
+        255,
+        0
+      ],
+      "right_arm": [
+        255,
+        0,
+        0
+      ],
+      "left_leg": [
+        255,
+        0,
+        255
+      ],
+      "right_leg": [
+        0,
+        165,
+        255
+      ]
+    },
+    "ui": {
+      "button_pressed": [
+        0,
+        200,
+        0
+      ],
+      "button_unpressed": [
+        50,
+        50,
+        50
+      ],
+      "button_border_pressed": [
+        0,
+        255,
+        0
+      ],
+      "button_border_unpressed": [
+        100,
+        100,
+        100
+      ],
+      "text_info": [
+        0,
+        255,
+        0
+      ],
+      "text_skeleton": [
+        255,
+        255,
+        255
+      ]
+    }
+  },
+  "keyboard_shortcuts": {
+    "play_pause": "space",
+    "quit": "q",
+    "jump_back": "c",
+    "jump_forward": "m",
+    "step_back": "v",
+    "step_forward": "n",
+    "mark_clip": "b",
+    "select_video": "f",
+    "quit_alt": "x"
+  },
+  "skeleton_processing": {
+    "useMediaPipe3D": false,
+    "description": "2D skeleton processing with MediaPipe 2D landmarks (3D processing removed)"
+  },
+  "advanced": {
+    "debug": {
+      "enabled": false,
+      "verbose_logging": false
+    },
+    "performance": {
+      "max_fps": 60,
+      "memory_limit_mb": 1024
+    }
+  }
+}
